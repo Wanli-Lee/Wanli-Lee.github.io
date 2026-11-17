@@ -38,14 +38,14 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; font-size: 15px; }
 
 body {
   font-family: var(--font-body);
   color: var(--ink);
   background: var(--bg);
-  line-height: 1.7;
-  font-size: 20px;
+  line-height: 1.6;
+  font-size: 18px;
   font-weight: 420;
   font-optical-sizing: auto;
   -webkit-font-smoothing: antialiased;
@@ -144,7 +144,7 @@ summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   scroll-margin-top: 5rem;
   max-width: 1180px;
   margin: 0 auto;
-  padding: 48px 40px 80px;
+  padding: 40px 40px 72px;
   display: flex;
   align-items: flex-start;
   position: relative;
@@ -165,8 +165,8 @@ summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 /* ---------- SIDEBAR / AUTHOR ---------- */
 .author-avatar {
-  width: 175px;
-  height: 175px;
+  width: 155px;
+  height: 155px;
   margin: 0 auto 18px;
   border-radius: 50%;
   overflow: hidden;
@@ -228,8 +228,8 @@ summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 /* ---------- BIO ---------- */
 .bio {
-  font-size: 1.02rem;
-  line-height: 1.72;
+  font-size: 1rem;
+  line-height: 1.65;
   color: var(--soft);
   max-width: 74ch;
   margin-bottom: 10px;
@@ -275,7 +275,7 @@ summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 /* ---------- SECTION HEADERS ---------- */
 h2 {
   font-family: var(--font-display);
-  font-size: 1.85rem;
+  font-size: 1.7rem;
   font-weight: 450;
   letter-spacing: -0.02em;
   line-height: 1.08;
@@ -284,8 +284,8 @@ h2 {
   padding-bottom: 10px;
   border-bottom: 2.5px solid var(--ink);
 }
-section { margin-bottom: 46px; scroll-margin-top: 4.5rem; }
-.about { margin-bottom: 38px; }
+section { margin-bottom: 38px; scroll-margin-top: 4.5rem; }
+.about { margin-bottom: 30px; }
 
 /* ---------- NEWS (timeline) ---------- */
 .news ul, .misc ul { list-style: none; }
@@ -303,7 +303,7 @@ section { margin-bottom: 46px; scroll-margin-top: 4.5rem; }
   position: relative;
   display: flex;
   gap: 16px;
-  padding: 8px 0 8px 26px;
+  padding: 6px 0 6px 26px;
   font-size: 0.95rem;
   color: var(--soft);
   align-items: baseline;
@@ -411,12 +411,12 @@ section { margin-bottom: 46px; scroll-margin-top: 4.5rem; }
 .thread + .thread { margin-top: 8px; }
 .thread-title {
   font-family: var(--font-display);
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--ink);
   margin-bottom: 4px;
-  margin-top: 30px;
+  margin-top: 24px;
   display: inline-block;
   border-bottom: none;
   background-image: linear-gradient(var(--marker), var(--marker));
@@ -431,12 +431,31 @@ section { margin-bottom: 46px; scroll-margin-top: 4.5rem; }
   margin-bottom: 8px;
 }
 
+.foundation-entry {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.foundation-logo { width: 42px; height: 42px; object-fit: contain; margin-top: 3px; }
+.foundation-body { min-width: 0; }
+.foundation-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 8px; }
+.foundation-heading .pub-title { margin: 0; }
+.foundation-meta { font: 500 .8rem / 1.5 var(--font-ui); color: var(--faint); white-space: nowrap; }
+.foundation-meta .pub-role { margin-left: 10px; }
+.foundation-entry .pub-tldr { margin-bottom: 10px; }
+@media (max-width: 560px) {
+  .foundation-entry { grid-template-columns: 32px minmax(0, 1fr); gap: 12px; }
+  .foundation-logo { width: 32px; height: 32px; }
+}
+
 .pub {
   display: grid;
-  grid-template-columns: minmax(0, 42%) minmax(0, 1fr);
-  gap: 1.8rem;
+  grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+  gap: 1.5rem;
   align-items: start;
-  padding: 1.8rem 0;
+  padding: 1.5rem 0;
   border-top: 1px solid var(--line);
   border-bottom: none;
   scroll-margin-top: 5rem;
@@ -552,7 +571,7 @@ body.figure-open { overflow: hidden; }
 .pub-body { min-width: 0; }
 .pub-title {
   font-family: var(--font-display);
-  font-size: 1.28rem;
+  font-size: 1.18rem;
   font-weight: 500;
   letter-spacing: -0.01em;
   line-height: 1.32;
@@ -897,7 +916,7 @@ footer {
 
 /* ---------- RESPONSIVE ---------- */
 @media (max-width: 900px) {
-  body { font-size: 19px; }
+  body { font-size: 18px; }
   .topnav-inner { padding: 12px 20px; gap: 8px 18px; flex-wrap: wrap; }
   .layout { flex-direction: column; padding: 32px 22px 60px; }
   .sidebar { width: 100%; position: static; margin-bottom: 36px; }
