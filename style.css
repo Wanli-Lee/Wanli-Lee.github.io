@@ -82,6 +82,7 @@ a:hover { border-bottom-color: var(--accent); }
   border-bottom: 1px solid var(--line);
 }
 .topnav-inner {
+  align-items: center;
   max-width: 1180px;
   margin: 0 auto;
   padding: 13px 40px;
@@ -112,7 +113,8 @@ a:hover { border-bottom-color: var(--accent); }
 }
 .topnav a:hover { color: var(--ink); border-bottom: none; }
 .topnav a:hover::after { transform: scaleX(1); }
-.topnav .nav-home { color: var(--ink); font-weight: 700; }
+.topnav .nav-home { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 700; }
+.nav-home img { display: block; margin-block: -7px; }
 .nav-more { position: relative; }
 .nav-more summary {
   padding: 2px 0;
